@@ -1,0 +1,7 @@
+# How RustySalamander lists this plugin when the repository is added in
+# Settings → Plugins → Add repository… (see RustySalamander's docs/PLUGINS.md)
+id = "scp"
+tag = "scp-v"
+changelog = "CHANGELOG.md"
+name = { en = "SCP (SSH servers)", cs = "SCP (servery SSH)" }
+description = { en = "Connects to servers over SSH and works with their files through the SCP protocol.", cs = "Připojuje se k serverům přes SSH a pracuje s jejich soubory protokolem SCP." }
