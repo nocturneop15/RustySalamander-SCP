@@ -1,6 +1,10 @@
 # SCP plugin: changelog
 
-The plugin's own versions, apart from the program's. Releases are tagged `scp-v<version>` in the RustySalamander repository.
+The plugin's own versions, apart from the program's. Releases are tagged `scp-v<version>` in this repository, RustySalamander-SCP (before 0.6.3-alpha, in the RustySalamander repository).
+
+## 0.6.3-alpha (2026-12-16)
+
+- **Released from its own repository:** the plugin now lives in [RustySalamander-SCP](https://github.com/nocturneop15/RustySalamander-SCP), and its updates come from there; this release is the bridge that moves an installed copy over. Nothing else changed.
 
 ## 0.6.2-alpha (2026-12-15)
 

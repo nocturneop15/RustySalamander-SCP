@@ -2,7 +2,7 @@
 name = "sal-plugin-scp"
 description = "RustySalamander plugin: files on SSH servers through the SCP protocol"
 # the plugin's own version, apart from the program's
-version = "0.6.2-alpha"
+version = "0.6.3-alpha"
 edition = "2021"
 rust-version = "1.89"
 license = "GPL-2.0-or-later"

@@ -1321,7 +1321,7 @@ source = "git+https://github.com/nocturneop15/RustySalamander?tag=v0.9.23-beta#0
 
 [[package]]
 name = "sal-plugin-scp"
-version = "0.6.2-alpha"
+version = "0.6.3-alpha"
 dependencies = [
  "russh",
  "sal-plugin-api",

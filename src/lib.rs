@@ -65,7 +65,7 @@ fn home_dir() -> Option<PathBuf> {
 impl Plugin for Scp {
     const ID: &'static str = "scp";
     const VERSION: &'static str = env!("CARGO_PKG_VERSION");
-    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander", tag: "scp-v", changelog: "plugins/scp/CHANGELOG.md" };
+    const UPDATES: Updates = Updates { repo: "nocturneop15/RustySalamander-SCP", tag: "scp-v", changelog: "CHANGELOG.md" };
     const NAME: &'static str = n_("SCP (SSH servers)");
     const DESCRIPTION: &'static str = n_("Connects to servers over SSH and works with their files through the SCP protocol. Start with Plugins → Connect to server…");
 
